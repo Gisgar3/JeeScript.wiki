@@ -1,1 +1,1 @@
-Welcome to the JeeScript wiki!
+Welcome to the **JeeScript** Wiki! You can find loads of information regarding **JeeScript**!
