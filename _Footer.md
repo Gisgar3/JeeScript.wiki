@@ -1,1 +1,1 @@
-Copyright (c) Gavin Isgar 2018
+Copyright (C) Gavin Isgar 2018
